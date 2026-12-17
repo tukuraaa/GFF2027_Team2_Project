@@ -1,5 +1,4 @@
-﻿using PESDISASTER;
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace AtsumareGyogun
 {
